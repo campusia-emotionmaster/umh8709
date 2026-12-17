@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "umh8709: interactive labs for Analytical techniques for skincare products and ingredients (EMOTION Erasmus Mundus Master)"
+version: "1.0.0"
+date-released: "2026-12-17"
+doi: "10.5281/zenodo.25336409"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25336409"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25336410"
+    description: "Version 1.0.0"
+license: MIT
+url: "https://campusia-emotionmaster.github.io/umh8709/"
+repository-code: "https://github.com/campusia-emotionmaster/umh8709"
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "Barrajón-Catalán"
+    given-names: "Enrique"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0001-8113-0795"
+  - family-names: "Díaz-Puertas"
+    given-names: "Rocío"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-3288-5697"
+  - family-names: "Micol"
+    given-names: "Vicente"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0001-8089-0696"
+  - family-names: "Álvarez-Martínez"
+    given-names: "Francisco Javier"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5275-1282"
+  - family-names: "Losada-Echeberría"
+    given-names: "María"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-9083-3692"
+keywords:
+  - analytical chemistry
+  - cosmetics analysis
+  - chromatography
+  - UV-Vis spectroscopy
+  - quality control
+  - skin care
+  - virtual laboratory
+  - adaptive learning
+  - AI tutor
+  - EMOTION Erasmus Mundus
